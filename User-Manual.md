@@ -1,6 +1,3 @@
-Platypus-Mobile
-=====================
-
 The Ionic application which runs on the client's device.
 Currently Working in Android
 
