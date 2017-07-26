@@ -1,7 +1,3 @@
-The Ionic application which runs on the client's device.
-Currently Working in Android
-
-### User Manual
 #### Install
 1. Pull the dev branch of this repo
 2. Install Ionic globally
