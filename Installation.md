@@ -1,3 +1,6 @@
+##Initioal requirements
+Please ensure instructions at [Platypus-API](https://github.com/COS301-brute-force/Platypus-API/wiki/Installation) have been followed to ensure that the API is set up correctly.
+
 #### Install
 1. Pull the dev branch of this repo
 2. Install Ionic globally
