@@ -1,4 +1,4 @@
-# Platypus-API User Manual
+# Platypus-Mobile User Manual
 
 * Mia Gerber  
 * Matthew Perry  
