@@ -11,9 +11,9 @@
 # The interface is unusable or broken?
 * Your're solution may not be supported, please send a bug report to our team to fix this
 # Creating a bill doesn't work or gives a timeout error?
-Ensure you gave SplitBill permission to use your camera when prompted upon launch. You may need to reinstall the app
-Ensure you have a internet connection or have some means of communicating with the server such as LAN
-Ensure the server didn't throw an error
+* Ensure you gave SplitBill permission to use your camera when prompted upon launch. You may need to reinstall the app
+* Ensure you have a internet connection or have some means of communicating with the server such as LAN
+* Ensure the server didn't throw an error
 
 
 
