@@ -1,4 +1,3 @@
-# Getting Started
 Ensure the app is installed on your mobile phone and a server has been configured to handle requests from the SplitBill app
 
 The app's menus and pages and sufficiently self explanatory when encountered for the first time. The app is designed to cater for all user groups who are familiar with an Android mobile device. 
